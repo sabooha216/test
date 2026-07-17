@@ -6,7 +6,7 @@ paymentMethod.pay(20.0);
 paymentMethod = new jwallyMethode();
 paymentMethod.pay(20.0);
 paymentMethod =  new kuraimiMethod();
-paymentMethod .pay(100.0)
+paymentMethod .pay(100.0);
 }
 
 abstract class PaymentMethod{

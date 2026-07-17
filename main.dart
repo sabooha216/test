@@ -3,7 +3,7 @@ PaymentMethod  paymentMethod;
 
 paymentMethod = new jaibMethod();
 paymentMethod.pay(20.0);
-paymentMethod = new jwallyMethode();
+paymentMethod = new jwallyMethod();
 paymentMethod.pay(20.0);
 paymentMethod =  new kuraimiMethod();
 paymentMethod .pay(100.0);
@@ -22,17 +22,17 @@ class jaibMethod implements PaymentMethod{
   }
   }
 
-  class jwallyMethode implements PaymentMethod{
+  class jwallyMethod implements PaymentMethod{
     @override
   bool pay(double amount){
-    print("paying $amount using jaibMethod");
+    print("paying $amount using jwallyMethod");
     return true;
   }
   }
    class kuraimiMethod implements PaymentMethod{
     @override
   bool pay(double amount){
-    print("paying $amount using jaibMethod");
+    print("paying $amount using kuraimiMethod");
     return true;
   }
   }
